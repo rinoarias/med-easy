@@ -1,0 +1,12 @@
+# Dependencias
+node_modules/
+npm-debug.log
+
+# Variables de Entorno y Datos Sensibles
+.env
+.env.*
+!.env.example
+
+# Archivos del SO
+.DS_Store
+Thumbs.db
